@@ -24,4 +24,4 @@ Install Python 3.x and run:
 📍 Mashhad, Iran  
 🔰 Beginner Python Developer | AI Enthusiast  
 📬 [LinkedIn Profile](...)
-[My Telegram Channel]( https://t.me/ZA_002 )
+[My Telegram Channel](https://t.me/LUMIOR1)
